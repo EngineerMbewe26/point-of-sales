@@ -10,7 +10,7 @@ XAMPP or WAMP — no internet connection required for daily sales.
 
 ---
 
-## ✅ What's included
+##  What's included
 
 - **Sell / POS screen** — fast checkout with product search, categories, barcode scanning, cart, and receipt printing
 - **Multiple payment methods** — Cash, Airtel Money, MTN Mobile Money, Zamtel Money, Bank Transfer, Card (with reference number & phone tracking for mobile money)
@@ -28,7 +28,7 @@ XAMPP or WAMP — no internet connection required for daily sales.
 
 ---
 
-## 🖥️ Requirements
+##  Requirements
 
 - **XAMPP** (Windows/Mac/Linux) or **WAMP** (Windows) — free download from apachefriends.org or wampserver.com
 - A web browser (Chrome, Edge, Firefox)
@@ -37,7 +37,7 @@ No coding knowledge is required to run it — just follow the steps below.
 
 ---
 
-## 🚀 Setup Instructions (XAMPP)
+##  Setup Instructions (XAMPP)
 
 1. **Install XAMPP** if you haven't already, and open the XAMPP Control Panel.
 2. Click **Start** next to **Apache** and **MySQL**.
@@ -78,7 +78,7 @@ need `sql/schema.sql`, which already includes everything.
 
 ---
 
-## 👤 User Roles
+##  User Roles
 
 | Role | Can do |
 |---|---|
@@ -90,7 +90,7 @@ Create more staff logins under **Staff Accounts** (admin only).
 
 ---
 
-## 💰 Setting up VAT, Currency & Store Details
+##  Setting up VAT, Currency & Store Details
 
 Go to **Business Settings** (admin only) to set:
 - Store name, address, phone, email
@@ -102,7 +102,7 @@ Go to **Business Settings** (admin only) to set:
 
 ---
 
-## 📷 Barcode Scanning
+##  Barcode Scanning
 
 Any regular USB barcode scanner works out of the box — it types the barcode
 like a keyboard and presses Enter, no special drivers needed. No USB scanner
@@ -121,7 +121,7 @@ uses a phone or laptop's own camera to read the barcode, no extra app needed
   *Generate Labels*, then *Print*. Works well with standard 40mm × 25mm label
   sheets.
 
-## 📱 Using the System on a Phone
+##  Using the System on a Phone
 
 The whole system works in a phone's web browser too, with a layout that
 adapts to the smaller screen — a tap-out menu instead of a full sidebar, and
@@ -143,7 +143,7 @@ A phone doesn't have a USB barcode scanner, so use the **camera button** (📷)
 on the POS screen instead — this makes a spare phone a handy second checkout
 point during busy periods.
 
-## 📲 SMS Payment Reminders
+##  SMS Payment Reminders
 
 Sends a text message to credit customers reminding them what they owe, using
 [Africa's Talking](https://africastalking.com) — a pay-as-you-go SMS gateway
@@ -167,7 +167,7 @@ offline as normal.
 
 ---
 
-## 📧 Automated Receipt Delivery (Email & WhatsApp)
+##  Automated Receipt Delivery (Email & WhatsApp)
 
 Automatically emails and/or WhatsApps a copy of the receipt to a customer
 right after checkout — no extra clicks needed at the till. It works whenever
@@ -217,7 +217,7 @@ it succeeded — with a **Resend** button if you need to try again.
 
 ---
 
-## 🧾 Daily Use — Quick Guide
+##  Daily Use — Quick Guide
 
 **Making a sale:** Go to *Sell / POS* → click products to add to cart → choose
 customer (or leave as walk-in) → choose payment method → for mobile money,
